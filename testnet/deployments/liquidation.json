@@ -1,0 +1,230 @@
+{
+  "startedAt": "2026-12-28T23:35:07.668Z",
+  "poolWasm": "a41fc53d6753b6c04eb15b021c55052366a4c8e0e21bc72700f461264ec1350e",
+  "contracts": {
+    "RWA": "CBSNG6NIFXYMQM65ACTAF2MPXHV6W3Y2JKQIDSLIM4KOL23B2AUDLBKW",
+    "USDC": "CDLOFC5OTHTDL5P3KO32KXHDFCD3NMD5GJ3XWVNGDIYZ4FCVRJ3Y6NL6",
+    "oracle": "CCEA63EHAMK44HYTJMF6BHLOTLYH5SQP62D2LKEEPOWEUEGDQE4DSDAQ",
+    "backstop": "CDGE3K7RVZCL5AR3GOBHOE6AFCCYB6XPKKQFMCYOJH7SSEAYM2F5DMDP"
+  },
+  "cases": [
+    {
+      "event": "control",
+      "pool": "CAMJIFXL63RK6HXIALS3U65UDWLXV5IDNEY6KA7NMPQUUS77OOVOVUPA",
+      "steps": [
+        {
+          "step": "borrower opens the loan",
+          "ok": true,
+          "tx": "8584b62a84df5e71a761f1e80fc806521a8d886402ee09d54244ee47211d2f71"
+        },
+        {
+          "step": "borrower takes another loan",
+          "ok": true,
+          "tx": "655562eb37e48581a1d69cdff0f59892ad7bcbd0d3df279fe4c3c8cdf2040f5b",
+          "ledger": 6495486
+        },
+        {
+          "step": "control: liquidation auction starts",
+          "ok": true,
+          "tx": "171eaba99237af44215343ed0b0ac362007f587f46c6b0dc29e8cce394d3b97d",
+          "ledger": 6495502
+        },
+        {
+          "step": "control: liquidator fills the auction",
+          "ok": true,
+          "tx": "9dd01722e86b154c045fb8a5de8958bb21830e5abe92f844c9885f8cf28a5b92",
+          "ledger": 6495701
+        },
+        {
+          "step": "control: liquidator withdraws all the collateral",
+          "ok": true,
+          "tx": "88d8ed3621514aa51adbdc6fcb9ac14817076eb5e23e4246d79fbcb0d0b9c983",
+          "ledger": 6495702
+        }
+      ],
+      "debt": "11000.0014390",
+      "books": {
+        "expected": "235000.0000000",
+        "real": "235000.0000000"
+      },
+      "auctionLedger": 6495503,
+      "outcome": {
+        "filledAfterLedgers": 198,
+        "debt": "11000.0115647",
+        "paid": "11000.0116135",
+        "collateralClaim": "198000.0000000",
+        "collateralWithdrawn": "198000.0000000",
+        "badDebt": "0.0000000"
+      }
+    },
+    {
+      "event": "freeze_pool",
+      "pool": "CBAZYIWHXCCPJBV4K2CRMSBBXIOLARGGMMF6B52BWYRHYG3NJXIEEMJL",
+      "steps": [
+        {
+          "step": "borrower opens the loan",
+          "ok": true,
+          "tx": "51f18b6e353352c56f8eeb5c25873b0a0f9d47e8943d2977e0b5ce0a672ea25c"
+        },
+        {
+          "step": "issuer freezes the pool",
+          "ok": true,
+          "tx": "712165a3e5c205f50e34b997dd70870785fd55e050a1343297aa4e5500ea8301",
+          "ledger": 6495495
+        },
+        {
+          "step": "borrower takes another loan",
+          "ok": true,
+          "tx": "6f805b6d5c1f090dec7178eaa872bbcc240bda57524061a50c9326039e2e1b35",
+          "ledger": 6495496
+        },
+        {
+          "step": "freeze_pool: liquidation auction starts",
+          "ok": true,
+          "tx": "839e75c0a176d3313460e229b6e4a5de258aa20ef18e8ac968dc830152f1f48d",
+          "ledger": 6495503
+        },
+        {
+          "step": "freeze_pool: liquidator fills the auction",
+          "ok": true,
+          "tx": "08381382deeb52ff7475a05c726f89e252036985cd864dcf11c5089c93ee2a6b",
+          "ledger": 6495905
+        },
+        {
+          "step": "freeze_pool: liquidator withdraws all the collateral",
+          "ok": false,
+          "error": "Error(Contract, #11)"
+        }
+      ],
+      "debt": "11000.0011878",
+      "books": {
+        "expected": "235000.0000000",
+        "real": "235000.0000000"
+      },
+      "auctionLedger": 6495504,
+      "outcome": {
+        "filledAfterLedgers": 401,
+        "debt": "11000.0210498",
+        "paid": "0.0000000",
+        "collateralClaim": "200000.0000000",
+        "collateralWithdrawn": "0.0000000",
+        "badDebt": "11000.0210985"
+      }
+    },
+    {
+      "event": "clawback_pool",
+      "pool": "CD7O6QJNNU4QBQLGUG4GWN3LRGSLQK654BXC6J45RACBERWGA7Q65LGM",
+      "steps": [
+        {
+          "step": "borrower opens the loan",
+          "ok": true,
+          "tx": "e29aeaed78e71770b46ffc613ad0ee6f20f0170e1f3ecd14cc6f278f4d71cdd6"
+        },
+        {
+          "step": "issuer claws back the collateral",
+          "ok": true,
+          "tx": "c25b55e87fabdfb20a4a38eebc242e27cee590e226d4bc96f2bcac176521cee4",
+          "ledger": 6495497
+        },
+        {
+          "step": "borrower takes another loan",
+          "ok": true,
+          "tx": "a135fece5080db66e3f7bc3383763afa37b942ad83a27a0fe99ab5101efeb3a0",
+          "ledger": 6495498
+        },
+        {
+          "step": "clawback_pool: liquidation auction starts",
+          "ok": true,
+          "tx": "46c288765c8bf9cc5eade6ceaa6c4b61af5a926dfcab96754256f81bbf3d880a",
+          "ledger": 6495504
+        },
+        {
+          "step": "clawback_pool: liquidator fills the auction",
+          "ok": true,
+          "tx": "570760e51d08b52c97256cc47a40c8b7e9451fc1d6595d2e9f30e3f5335db57f",
+          "ledger": 6495867
+        },
+        {
+          "step": "clawback_pool: liquidator withdraws all the collateral",
+          "ok": false,
+          "error": "Error(Contract, #10)"
+        },
+        {
+          "step": "clawback_pool: liquidator withdraws what the pool still holds",
+          "ok": true,
+          "tx": "664e7171cb9129638aa4b4d2c501b4180d726c40a95b7c8fdbd999e7877a9236",
+          "ledger": 6495868
+        }
+      ],
+      "debt": "11000.0009010",
+      "books": {
+        "expected": "235000.0000000",
+        "real": "35000.0000000"
+      },
+      "auctionLedger": 6495505,
+      "outcome": {
+        "filledAfterLedgers": 362,
+        "debt": "11000.0188164",
+        "paid": "2090.0035844",
+        "collateralClaim": "200000.0000000",
+        "collateralWithdrawn": "35000.0000000",
+        "badDebt": "8910.0153139"
+      }
+    },
+    {
+      "event": "unauthorized_liquidator",
+      "pool": "CBP6RQF2NWL5KBFF7D6RE3JR7GRS47FCWFDCHPJVZTLN3RMRMUILGP4Z",
+      "steps": [
+        {
+          "step": "borrower opens the loan",
+          "ok": true,
+          "tx": "38c2166752121bbe0560d0e72f54b56e2fb8673eb34f67e662cc69c9563bf2b5"
+        },
+        {
+          "step": "issuer revokes the liquidator's authorization",
+          "ok": true,
+          "tx": "19d1c043a7939bbae995b8eb8a29719b581a1dba27512a6b974367e0826472f9",
+          "ledger": 6495499
+        },
+        {
+          "step": "borrower takes another loan",
+          "ok": true,
+          "tx": "f6dc76ee4fe6a767cb309022c17368adbdb4f27c83c51033802f8bab62a35a91",
+          "ledger": 6495500
+        },
+        {
+          "step": "unauthorized_liquidator: liquidation auction starts",
+          "ok": true,
+          "tx": "1b6bc7083d462d2528f1e6faa32fd65b005b0edc7742e9143e32aca50f141e26",
+          "ledger": 6495505
+        },
+        {
+          "step": "unauthorized_liquidator: liquidator fills the auction",
+          "ok": true,
+          "tx": "0182ad103225f315f0d482d1fdb05ad58fe3fa9bb65b1fecd381d433cdceadff",
+          "ledger": 6495907
+        },
+        {
+          "step": "unauthorized_liquidator: liquidator withdraws all the collateral",
+          "ok": false,
+          "error": "Error(Contract, #11)"
+        }
+      ],
+      "debt": "11000.0006144",
+      "books": {
+        "expected": "235000.0000000",
+        "real": "235000.0000000"
+      },
+      "auctionLedger": 6495506,
+      "outcome": {
+        "filledAfterLedgers": 401,
+        "debt": "11000.0203803",
+        "paid": "0.0000000",
+        "collateralClaim": "200000.0000000",
+        "collateralWithdrawn": "0.0000000",
+        "badDebt": "11000.0204290"
+      }
+    }
+  ],
+  "liquidationPrice": "0.0621156"
+}

@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "network": "testnet",
+  "pool": "CCEBVDYM32YNYCVNRXQKDFFPISJJCV557CDZEIRBEE4NCV4KHPQ44HGF",
+  "name": "TestnetV2",
+  "ledger": 6505749,
+  "poolWasm": "a41fc53d6753b6c04eb15b021c55052366a4c8e0e21bc72700f461264ec1350e",
+  "status": 0,
+  "oracleDecimals": 7,
+  "backstopTakeRate": 1000000,
+  "maxPositions": 8,
+  "minCollateral": "0",
+  "backstopUsdc": "1727873116263",
+  "backstopQueuedPct": 0.0414666,
+  "reserves": [
+    {
+      "asset": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "code": "XLM",
+      "issuer": null,
+      "native": true,
+      "powers": null,
+      "price": "4200000",
+      "priceTimestamp": 1798552406,
+      "config": {
+        "c_factor": 9000000,
+        "decimals": 7,
+        "enabled": true,
+        "index": 0,
+        "l_factor": 9000000,
+        "max_util": 9500000,
+        "r_base": 5000,
+        "r_one": 300000,
+        "r_three": 10000000,
+        "r_two": 2000000,
+        "reactivity": 50,
+        "supply_cap": "170141183460469231731687303715884105727",
+        "util": 5000000
+      },
+      "supplied": "2045517706733007",
+      "borrowed": "1893130750815052",
+      "poolBalance": {
+        "amount": "158276744471680",
+        "authorized": true,
+        "clawback": false
+      }
+    },
+    {
+      "asset": "CAZAQB3D7KSLSNOSQKYD2V4JP5V2Y3B4RDJZRLBFCCIXDCTE3WHSY3UE",
+      "code": "wETH",
+      "issuer": "GATALTGTWIOT6BUDBCZM3Q4OQ4BO2COLOAZ7IYSKPLC2PMSOPPGF5V56",
+      "native": false,
+      "powers": {
+        "authRequired": false,
+        "authRevocable": false,
+        "clawbackEnabled": false
+      },
+      "price": "40000000000",
+      "priceTimestamp": 1798552406,
+      "config": {
+        "c_factor": 8500000,
+        "decimals": 7,
+        "enabled": true,
+        "index": 1,
+        "l_factor": 8000000,
+        "max_util": 9500000,
+        "r_base": 7000,
+        "r_one": 500000,
+        "r_three": 15000000,
+        "r_two": 3000000,
+        "reactivity": 200,
+        "supply_cap": "170141183460469231731687303715884105727",
+        "util": 6000000
+      },
+      "supplied": "2501390628",
+      "borrowed": "2428789412",
+      "poolBalance": {
+        "amount": "87623281",
+        "authorized": true,
+        "clawback": false
+      }
+    },
+    {
+      "asset": "CAP5AMC2OHNVREO66DFIN6DHJMPOBAJ2KCDDIMFBR7WWJH5RZBFM3UEI",
+      "code": "wBTC",
+      "issuer": "GATALTGTWIOT6BUDBCZM3Q4OQ4BO2COLOAZ7IYSKPLC2PMSOPPGF5V56",
+      "native": false,
+      "powers": {
+        "authRequired": false,
+        "authRevocable": false,
+        "clawbackEnabled": false
+      },
+      "price": "1000000000000",
+      "priceTimestamp": 1798552411,
+      "config": {
+        "c_factor": 9000000,
+        "decimals": 7,
+        "enabled": true,
+        "index": 2,
+        "l_factor": 9000000,
+        "max_util": 9500000,
+        "r_base": 7000,
+        "r_one": 500000,
+        "r_three": 15000000,
+        "r_two": 2000000,
+        "reactivity": 100,
+        "supply_cap": "170141183460469231731687303715884105727",
+        "util": 6000000
+      },
+      "supplied": "137055687",
+      "borrowed": "135220825",
+      "poolBalance": {
+        "amount": "2473652",
+        "authorized": true,
+        "clawback": false
+      }
+    },
+    {
+      "asset": "CAQCFVLOBK5GIULPNZRGATJJMIZL5BSP7X5YJVMGCPTUEPFM4AVSRCJU",
+      "code": "USDC",
+      "issuer": "GATALTGTWIOT6BUDBCZM3Q4OQ4BO2COLOAZ7IYSKPLC2PMSOPPGF5V56",
+      "native": false,
+      "powers": {
+        "authRequired": false,
+        "authRevocable": false,
+        "clawbackEnabled": false
+      },
+      "price": "10000000",
+      "priceTimestamp": 1798552411,
+      "config": {
+        "c_factor": 9500000,
+        "decimals": 7,
+        "enabled": true,
+        "index": 3,
+        "l_factor": 9500000,
+        "max_util": 9500000,
+        "r_base": 5000,
+        "r_one": 300000,
+        "r_three": 10000000,
+        "r_two": 1000000,
+        "reactivity": 20,
+        "supply_cap": "170141183460469231731687303715884105727",
+        "util": 7000000
+      },
+      "supplied": "3622367804382",
+      "borrowed": "3037073807242",
+      "poolBalance": {
+        "amount": "586636042727",
+        "authorized": true,
+        "clawback": false
+      }
+    },
+    {
+      "asset": "CD2JYLB3LN335YIKXOWAJDUKV6WKEERTHHTVEX47OISHFH7OHQOUNB2W",
+      "code": "BONDTEST",
+      "issuer": "GAXALJJ72HSTOBZETML6AKI2HO52PAQ3EDXGILROWZ4PF2S7QCBIOUWY",
+      "native": false,
+      "candidate": true,
+      "powers": {
+        "authRequired": false,
+        "authRevocable": true,
+        "clawbackEnabled": true
+      },
+      "price": "25000000",
+      "priceTimestamp": null,
+      "config": {
+        "c_factor": 0,
+        "l_factor": 0,
+        "decimals": 7,
+        "enabled": true,
+        "util": 8000000,
+        "max_util": 9500000,
+        "r_base": 50000,
+        "r_one": 500000,
+        "r_two": 1000000,
+        "r_three": 10000000,
+        "reactivity": 20,
+        "supply_cap": "170141183460469231731687303715884105727",
+        "index": 4
+      },
+      "supplied": "0",
+      "borrowed": "0",
+      "poolBalance": null
+    }
+  ]
+}

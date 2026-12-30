@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "network": "testnet",
+  "pool": "CBRJXE6R3OTODQRTYVRTB47YVBTDLTKJDFAIYCU4XB7JYLYHJ7NZZZKY",
+  "name": "Simulado",
+  "ledger": 6419756,
+  "poolWasm": "a41fc53d6753b6c04eb15b021c55052366a4c8e0e21bc72700f461264ec1350e",
+  "status": 0,
+  "oracleDecimals": 7,
+  "backstopTakeRate": 1000000,
+  "maxPositions": 6,
+  "minCollateral": "0",
+  "backstopUsdc": "625012500000",
+  "backstopQueuedPct": 0,
+  "reserves": [
+    {
+      "asset": "CBTZKQGLTMJRRRNEMOEHVTCHADQCPEBP2UWWQLXQ3BBS7VCQLZUSHIBQ",
+      "code": "USDC",
+      "issuer": "GCZWRZBWK3QCZHXZMD3R4YK3YBCIVAADOEQEGXD4BUI43VN6NWXSTVA5",
+      "native": false,
+      "powers": {
+        "authRequired": false,
+        "authRevocable": false,
+        "clawbackEnabled": false
+      },
+      "price": "10000000",
+      "priceTimestamp": 1798122439,
+      "config": {
+        "c_factor": 9500000,
+        "decimals": 7,
+        "enabled": true,
+        "index": 0,
+        "l_factor": 9500000,
+        "max_util": 9500000,
+        "r_base": 50000,
+        "r_one": 500000,
+        "r_three": 10000000,
+        "r_two": 1000000,
+        "reactivity": 20,
+        "supply_cap": "170141183460469231731687303715884105727",
+        "util": 8000000
+      },
+      "supplied": "300001155483",
+      "borrowed": "120001283870",
+      "poolBalance": {
+        "amount": "180000000000",
+        "authorized": true,
+        "clawback": false
+      }
+    },
+    {
+      "asset": "CDUXVMBYRVYXMCIVUV6JFEMODKYX4AZW4IZDXL5INRMM4NVB76G3CCBV",
+      "code": "RWATEST",
+      "issuer": "GAMJZ4CLQCSXQIY63BQSKLY45LTXWD5KKM7365XUJQUJ6AY3RIY2EI4S",
+      "native": false,
+      "powers": {
+        "authRequired": false,
+        "authRevocable": true,
+        "clawbackEnabled": true
+      },
+      "price": "1000000",
+      "priceTimestamp": 1798122439,
+      "config": {
+        "c_factor": 7500000,
+        "decimals": 7,
+        "enabled": true,
+        "index": 1,
+        "l_factor": 7500000,
+        "max_util": 9500000,
+        "r_base": 50000,
+        "r_one": 500000,
+        "r_three": 10000000,
+        "r_two": 1000000,
+        "reactivity": 20,
+        "supply_cap": "170141183460469231731687303715884105727",
+        "util": 8000000
+      },
+      "supplied": "2350000000000",
+      "borrowed": "0",
+      "poolBalance": {
+        "amount": "350000000000",
+        "authorized": true,
+        "clawback": true
+      }
+    }
+  ]
+}

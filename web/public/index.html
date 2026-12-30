@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freeze Drill</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header>
+  <strong data-t="name"></strong>
+  <button id="lang" class="quiet" type="button"></button>
+</header>
+<main>
+  <section>
+    <h1 data-t="title"></h1>
+    <p class="lead" data-t="lead"></p>
+    <form id="read">
+      <label><span data-t="poolLabel"></span>
+        <input id="pool" name="pool" required pattern="C[A-Z2-7]{55}" spellcheck="false" autocomplete="off" placeholder="C…"></label>
+      <label><span data-t="networkLabel"></span>
+        <select id="network"><option value="testnet">Testnet</option><option value="mainnet">Mainnet (experimental)</option></select></label>
+      <button type="submit" data-t="readButton"></button>
+      <button id="example" class="quiet" type="button" data-t="exampleButton"></button>
+    </form>
+    <p id="status" role="status"></p>
+  </section>
+  <section id="assets" hidden></section>
+  <section id="report" hidden></section>
+</main>
+<footer><a href="https://github.com/Dione-b/freeze-drill" data-t="source"></a></footer>
+</body>
+</html>

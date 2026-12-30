@@ -1,0 +1,20 @@
+[package]
+name = "simulado-engine"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+description = "Simula congelamento e confisco pelo emissor num pool Blend v2"
+
+[[bin]]
+name = "simulado"
+path = "src/main.rs"
+
+[dependencies]
+# Embute os wasms da Blend v2. O do pool é o mesmo que roda na mainnet; ver o teste `embeds_the_mainnet_pool_wasm`.
+blend-contract-sdk = { version = "=2.25.0", features = ["testutils"] }
+soroban-sdk = { version = "25.3.0", features = ["testutils"] }
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"

@@ -1,0 +1,44 @@
+{
+  "pool": "CDZPYJGCGUAOTDJX6RCCNZHYCWLMXOK67KIP4OLFBDT6YK2TEVCTVRYR",
+  "token": "CBSNG6NIFXYMQM65ACTAF2MPXHV6W3Y2JKQIDSLIM4KOL23B2AUDLBKW",
+  "date": "2026-12-29T15:00:20.818Z",
+  "withdrawals": {
+    "small": 1000,
+    "large": 30000
+  },
+  "poolBalanceAfterClawback": 25000,
+  "steps": [
+    {
+      "step": "issuer freezes the pool",
+      "ok": true,
+      "tx": "95449f079bd52bbfcbd9a4af745168623cd4ef990fa66e4fd31578f1e322a79c",
+      "ledger": 6506547
+    },
+    {
+      "step": "depositor's withdrawal, simulated before the freeze",
+      "ok": false,
+      "error": "Error(Contract, #11)",
+      "tx": "aa48350649e999088ab9a3ca8807cd40154ff42ce8d9df5619f4359c66e791da",
+      "ledger": 6506548
+    },
+    {
+      "step": "issuer unfreezes the pool",
+      "ok": true,
+      "tx": "d92af825d76b0fdba932cad576cb732e4277a91cfa3acf309898d916048f2cc2",
+      "ledger": 6506549
+    },
+    {
+      "step": "issuer claws back most of the pool's balance",
+      "ok": true,
+      "tx": "d1864245260fe77f41adc41e9503a23de7727ead85f6869ffb10e02e2d67cc0b",
+      "ledger": 6506550
+    },
+    {
+      "step": "depositor's withdrawal, simulated before the clawback",
+      "ok": false,
+      "error": "Error(Contract, #10)",
+      "tx": "eafccbb1dc82e2ff46167d7eeba488705b1f8769672ffd0e5fd55bcb82ffb41a",
+      "ledger": 6506551
+    }
+  ]
+}

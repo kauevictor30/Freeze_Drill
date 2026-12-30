@@ -1,0 +1,59 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f5f6f3; --card: #fff; --ink: #17211d; --soft: #5a665f; --line: #d9ddd6;
+  --accent: #0f5c8c; --on-accent: #fff; --bad: #a92c1f; --bad-bg: #fbeae6; --good: #22693f; --good-bg: #e6f2ea;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111614; --card: #1a211e; --ink: #e8ede9; --soft: #9daaa3; --line: #323c37;
+    --accent: #7cc0ea; --on-accent: #0c1a23; --bad: #f39a8c; --bad-bg: #3a1f1b; --good: #8dd3a7; --good-bg: #1b3325;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; overflow-wrap: break-word; }
+header, main, footer { max-width: 60rem; margin: 0 auto; padding: 1rem 1.25rem; }
+header { display: flex; justify-content: space-between; align-items: center; }
+main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; padding-bottom: 4rem; }
+h1 { font-size: clamp(1.6rem, 4.5vw, 2.4rem); line-height: 1.15; margin: 1rem 0 .5rem; max-width: 24ch; text-wrap: balance; }
+h2 { font-size: 1.35rem; line-height: 1.25; margin: 0 0 .4rem; text-wrap: balance; }
+h3 { font-size: 1.05rem; margin: 0; }
+p { margin: 0 0 .75rem; max-width: 65ch; }
+.lead { font-size: 1.1rem; color: var(--soft); }
+.note { color: var(--soft); font-size: .92rem; }
+form, .options { display: flex; flex-wrap: wrap; gap: .75rem; align-items: end; }
+label { display: grid; gap: .25rem; font-size: .9rem; color: var(--soft); min-width: 0; }
+#read label:first-child { flex: 1 1 22rem; }
+input, select, button { font: inherit; color: var(--ink); padding: .55rem .7rem; border: 1px solid var(--line); border-radius: 6px; background: var(--card); min-width: 0; max-width: 100%; min-height: 2.75rem; }
+input { width: 100%; }
+.options input { width: 8rem; }
+#assets details { margin-bottom: 1.5rem; }
+#assets details .options label:first-child { flex: 1 1 22rem; }
+#assets details .options label:first-child input { width: 100%; }
+button { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; cursor: pointer; }
+button.quiet { background: none; color: var(--accent); border-color: var(--line); font-weight: 500; }
+button:disabled { opacity: .55; cursor: progress; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+#status:empty { display: none; }
+#status { margin-top: .9rem; }
+#status.error { color: var(--bad); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--card); margin: .75rem 0 1.25rem; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: .55rem .8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: .85rem; color: var(--soft); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:has(input:checked) { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+td label { display: flex; gap: .5rem; align-items: center; color: var(--ink); font-size: 1rem; font-weight: 600; }
+td input { width: auto; min-height: 0; }
+#report > h3 { margin-top: 1.75rem; }
+.num { text-align: right; white-space: nowrap; }
+.scenarios { list-style: none; margin: 1.25rem 0; padding: 0; display: grid; gap: .75rem; }
+.scenarios > li { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.1rem; display: grid; grid-template-columns: 1fr auto; gap: .35rem 1rem; }
+.scenarios p, .scenarios details { grid-column: 1 / -1; margin: 0; }
+.badge { font-size: .85rem; font-weight: 700; padding: .1rem .6rem; border-radius: 99px; align-self: start; border: 1px solid var(--line); color: var(--soft); }
+.badge.fail { color: var(--bad); background: var(--bad-bg); border-color: transparent; }
+.badge.pass { color: var(--good); background: var(--good-bg); border-color: transparent; }
+summary { cursor: pointer; color: var(--accent); }
+details ul { margin: .5rem 0; padding-left: 1.2rem; }
+a { color: var(--accent); }
+code { font-size: .88rem; overflow-wrap: anywhere; }

@@ -1,0 +1,7 @@
+node_modules/
+target/
+.keys/
+.env
+testnet/deployments/local.json
+/pool.json
+/relatorio.json

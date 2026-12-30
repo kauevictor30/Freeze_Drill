@@ -1,0 +1,19 @@
+diff --git a/test-suites/src/token.rs b/test-suites/src/token.rs
+index f049031..165f56f 100644
+--- a/test-suites/src/token.rs
++++ b/test-suites/src/token.rs
+@@ -2,9 +2,11 @@ use sep_41_token::testutils::{MockTokenClient, MockTokenWASM};
+ use soroban_sdk::{testutils::Address as _, Address, Env, IntoVal};
+ 
+ pub fn create_stellar_token<'a>(e: &Env, admin: &Address) -> (Address, MockTokenClient<'a>) {
+-    let contract_id = e
+-        .register_stellar_asset_contract_v2(admin.clone())
+-        .address();
++    let sac = e.register_stellar_asset_contract_v2(admin.clone());
++    // SPIKE: emissor com poderes de congelar e confiscar
++    sac.issuer().set_flag(soroban_sdk::testutils::IssuerFlags::RevocableFlag);
++    sac.issuer().set_flag(soroban_sdk::testutils::IssuerFlags::ClawbackEnabledFlag);
++    let contract_id = sac.address();
+     let client = MockTokenClient::new(e, &contract_id);
+     // set admin to bump instance
+     client.set_admin(admin);

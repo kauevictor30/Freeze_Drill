@@ -1,0 +1,18 @@
+{
+  "name": "simulado-testnet",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "stack": "node src/stack.ts",
+    "pool": "node src/pool.ts",
+    "drill": "node src/drill.ts",
+    "refused": "node src/refused.ts",
+    "liquidation": "node src/liquidation.ts",
+    "register": "node src/register.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": { "@stellar/stellar-sdk": "17.5.0" },
+  "devDependencies": { "@types/node": "^24.0.0", "typescript": "^5.9.0" }
+}

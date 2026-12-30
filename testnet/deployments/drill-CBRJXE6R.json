@@ -1,0 +1,47 @@
+{
+  "pool": "CBRJXE6R3OTODQRTYVRTB47YVBTDLTKJDFAIYCU4XB7JYLYHJ7NZZZKY",
+  "poolWasm": "a41fc53d6753b6c04eb15b021c55052366a4c8e0e21bc72700f461264ec1350e",
+  "date": "2026-12-24T11:20:34.654Z",
+  "before": {
+    "esperado": 235000,
+    "real": 235000,
+    "buraco": 0
+  },
+  "after": {
+    "esperado": 235000,
+    "real": 35000,
+    "buraco": 200000
+  },
+  "steps": [
+    {
+      "step": "emissor congela o pool",
+      "ok": true,
+      "tx": "95088af128d93576d526056cbc8e794f0919f052b905a5fcdf09c8e24292d30f"
+    },
+    {
+      "step": "devedor toma mais emprestado com a garantia congelada",
+      "ok": true,
+      "tx": "4a259fea1da0b91ede64f896dbceae1fbcb8d8620f421c4d239d1ba77ae53782"
+    },
+    {
+      "step": "depositante saca RWA com o pool congelado",
+      "ok": false,
+      "error": "Error(Contract, #11)"
+    },
+    {
+      "step": "emissor descongela o pool",
+      "ok": true,
+      "tx": "bb51d19fe164ff09797473ece595f26dcb6b4969ecd581eccbf8cfa9cdc4961e"
+    },
+    {
+      "step": "emissor confisca a garantia do devedor",
+      "ok": true,
+      "tx": "2047fd65304ee512f5ae74b70aa02dc9b7417ae2dbf223545c812d3141a39af4"
+    },
+    {
+      "step": "devedor toma mais emprestado sem garantia real",
+      "ok": true,
+      "tx": "006c04c5a717da23d268f00485bf18ed17aa589a58b3783d2d6b23a11e82da34"
+    }
+  ]
+}
