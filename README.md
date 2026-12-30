@@ -4,7 +4,7 @@
 
 **A stress test for lending pools on Stellar.** It answers one question: what happens to the pool's money if the issuer freezes or claws back the token used as collateral?
 
-[**Watch the demo** (1:47, captions, no sound)](docs/demo.mp4) · [Leia em português](README.pt-BR.md) · [How it works in detail](docs/technical.md)
+[**Watch the demo** (1:47, captions, no sound)](https://cdn.jsdelivr.net/gh/kauevictor30/Freeze_Drill@main/docs/demo.mp4) · [Leia em português](README.pt-BR.md) · [How it works in detail](docs/technical.md)
 
 > Prototype for Stellar Hacks: Full Orbit. Not audited. All transactions are on testnet, with worthless tokens.
 

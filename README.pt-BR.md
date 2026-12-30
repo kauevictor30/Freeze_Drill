@@ -2,7 +2,7 @@
 
 **Um teste de segurança para pools de empréstimo na Stellar.** Ele responde a uma pergunta: o que acontece com o dinheiro do pool se o emissor congelar ou confiscar o token dado como garantia?
 
-[**Veja o vídeo** (1min47s, legendas em inglês, sem som)](docs/demo.mp4) · [Read in English](README.md) · [Detalhes técnicos, em inglês](docs/technical.md)
+[**Veja o vídeo** (1min47s, legendas em inglês, sem som)](https://cdn.jsdelivr.net/gh/kauevictor30/Freeze_Drill@main/docs/demo.mp4) · [Read in English](README.md) · [Detalhes técnicos, em inglês](docs/technical.md)
 
 > Protótipo para o hackathon Stellar Hacks: Full Orbit. Não passou por auditoria. As transações acontecem só na testnet, com tokens sem valor.
 

@@ -40,7 +40,7 @@ The README has the addresses to paste, so you can repeat it. Nothing was sent to
 ## Check it yourself
 
 - Live demo, nothing to install: https://freeze-drill.vercel.app/
-- Video: https://github.com/Dione-b/freeze-drill/blob/master/docs/demo.mp4
+- Video: https://cdn.jsdelivr.net/gh/kauevictor30/Freeze_Drill@main/docs/demo.mp4
 - Code and instructions: https://github.com/Dione-b/freeze-drill
 - Run it on your computer with Docker, then open http://localhost:4173: `docker run --rm -p 4173:4173 ghcr.io/dione-b/freeze-drill`
 - There is no hosted demo.
